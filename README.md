@@ -14,8 +14,7 @@
 
 - **Node.js 环境**：需要安装 Node.js 18.x 或更高版本
   - 检查方式：在终端运行 `node -v`
-  - 下载地址：https://nodejs.org/
-
+  - 下载地址：<https://nodejs.org/>
 - **飞书应用配置**：
   - 拥有飞书开放平台企业自建应用权限
   - 已创建应用并添加机器人能力
@@ -36,8 +35,8 @@
 4. 配置权限（参考飞书开放平台文档）
 5. 配置事件订阅（使用长连接）
 6. 获取App ID和App Secret
-7. 获取 SINGLE_USER_CHAT_ID：请在手机飞书APP中，点击机器人进入聊天框，点击右上方三个点，向下滑动屏幕找到对应的会话ID
-8. 在使用本项目的时候，请务必将 API_Documentation.md文件考入当前Trae IDE项目工作空间所在的目录下
+7. 获取 SINGLE\_USER\_CHAT\_ID：请在手机飞书APP中，点击机器人进入聊天框，点击右上方三个点，向下滑动屏幕找到对应的会话ID
+8. 在使用本项目的时候，请务必将 API\_Documentation.md文件考入当前Trae IDE项目工作空间所在的目录下
 
 ### 2. 配置项目
 
@@ -57,6 +56,7 @@
 ```
 
 **配置说明：**
+
 - `MESSAGE_TIMEOUT_FIRST`：首次超时时间（毫秒），默认20000（20秒）
 - `MESSAGE_TIMEOUT_RETRY`：重试超时时间（毫秒），默认20000（20秒）
 
@@ -79,6 +79,7 @@ node index.js
 ```
 
 **脚本说明：**
+
 - `setup.bat`：首次配置向导，引导输入飞书应用凭证并启动
 - `start.bat`：快速启动脚本（需要先完成配置）
 
@@ -109,12 +110,12 @@ feishu-trae-bot/
 
 ## API接口
 
-| 接口 | 方法 | 说明 |
-|------|------|------|
-| `/health` | GET | 健康检查 |
-| `/api/config` | GET | 获取配置 |
-| `/api/config` | PUT | 更新配置 |
-| `/api/send` | POST | 发送飞书消息 |
+| 接口            | 方法   | 说明     |
+| ------------- | ---- | ------ |
+| `/health`     | GET  | 健康检查   |
+| `/api/config` | GET  | 获取配置   |
+| `/api/config` | PUT  | 更新配置   |
+| `/api/send`   | POST | 发送飞书消息 |
 
 ## 消息处理流程
 
@@ -134,6 +135,28 @@ Get-Content logs/combined.log
 Get-Content logs/combined.log -Wait
 ```
 
+
 ## 许可证
 
 MIT
+
+# feishu-toTrae-bot
+飞书消息自动转发 Trae 窗口机器人
+
+<!-- Star 实时数字徽章 -->
+![GitHub Stars](https://img.shields.io/github/stars/WRk-05/feishu-toTrae-bot?style=social)
+![GitHub Forks](https://img.shields.io/github/forks/WRk-05/feishu-toTrae-bot?style=social)
+![GitHub Issues](https://img.shields.io/github/issues/WRk-05/feishu-toTrae-bot?style=social)
+
+> ⭐ 如果项目对你有帮助，麻烦点个 Star 支持一下，感谢！
+
+## 📈 Star 
+<a href="https://star-history.com/#WRk-05/feishu-toTrae-bot&Date">
+  <picture>
+    <!-- 暗黑模式 -->
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=WRk-05/feishu-toTrae-bot&type=Date&theme=dark" />
+    <!-- 明亮模式 -->
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=WRk-05/feishu-toTrae-bot&type=Date" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=WRk-05/feishu-toTrae-bot&type=Date" />
+  </picture>
+</a>
